@@ -66,7 +66,7 @@ checks are built on `x86_64-linux` only.
 ```nix
 # flake.nix
 {
-  inputs.nixshare.url = "git+https://git.corbet.ch/corbet-nix/nixshare-corbet-ch.git?allRefs=1";
+  inputs.nixshare.url = "git+https://git.corbet.ch/corbet-nix/nixshare.git?allRefs=1";
 
   outputs = { self, nixpkgs, nixshare, ... }: {
     nixosConfigurations.host-a = nixpkgs.lib.nixosSystem {
@@ -118,7 +118,7 @@ checks are built on `x86_64-linux` only.
 
 `nixshare.watchdog.enable` and `nixshare.health.enable` both default to `true`
 once `nixshare.enable` is set. `peer` is resolved by ordinary NSS; if a
-[`nixnet`](https://git.corbet.ch/corbet-nix/nixnet-corbet-ch) peer publishes the
+[`nixnet`](https://git.corbet.ch/corbet-nix/nixnet) peer publishes the
 name, the share inherits whatever address failover that peer provides. nixnet
 is not an input of this flake.
 

@@ -69,11 +69,11 @@
         "narHash": "sha256-r7u8l+WuZ+GAeeBkiUPnnSonCnKsMtnKPFtgBDvl3WU=",
         "rev": "fa528f1a79940289e0b0deb0a71010098383584e",
         "type": "git",
-        "url": "https://git.corbet.ch/corbet-nix/nixk3s-corbet-ch.git"
+        "url": "https://git.corbet.ch/corbet-nix/nixk3s.git"
       },
       "original": {
         "type": "git",
-        "url": "https://git.corbet.ch/corbet-nix/nixk3s-corbet-ch.git"
+        "url": "https://git.corbet.ch/corbet-nix/nixk3s.git"
       }
     },
     "nixpkgs": {
