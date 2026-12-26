@@ -27,6 +27,9 @@ cache = false
 
 [publish]
 
+# The job's persistent environment, set up by ccid (moon and proto always). Two runs of this repository run at the same time.
+[runtime]
+
 [render]
 render_schema = 2
 [jobs.verify]
@@ -34,4 +37,4 @@ scheduler = "forgejo"
 runs_on = "linux"
 checks = ["native", "list"]
 workflow = "ci"
-command = ["bash", ".ci/run-cached.sh"]
+command = ["ccid:run-declared-checks"]
